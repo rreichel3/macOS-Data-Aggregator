@@ -171,7 +171,7 @@
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>158.0.4370.45</string>
+    <string>158.0.4370.61</string>
     <key>CFBundleSignature</key>
     <string>EDGE</string>
     <key>CFBundleURLTypes</key>
@@ -196,7 +196,7 @@
       </dict>
     </array>
     <key>CFBundleVersion</key>
-    <string>158.0.4370.45</string>
+    <string>158.0.4370.61</string>
     <key>CSFlags</key>
     <string>runtime,restrict,library-validation,kill</string>
     <key>DTCompiler</key>
@@ -233,7 +233,7 @@
     <key>MSEUProductType</key>
     <string>universal</string>
     <key>MSEUVersion</key>
-    <string>158.0.4370.45</string>
+    <string>158.0.4370.61</string>
     <key>NSAppTransportSecurity</key>
     <dict>
       <key>NSAllowsArbitraryLoads</key>
@@ -260,7 +260,7 @@
     <key>OSAScriptingDefinition</key>
     <string>scripting.sdef</string>
     <key>SCMRevision</key>
-    <string>b68f961247905cbca598f78f879145c09aacc1cf</string>
+    <string>933a6f1fcbadb6aa7d2048f66b7228145e38e68d</string>
     <key>SMPrivilegedExecutables</key>
     <dict>
       <key>com.microsoft.EdgeUpdater.helper</key>
