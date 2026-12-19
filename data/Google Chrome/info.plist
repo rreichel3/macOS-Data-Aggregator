@@ -171,7 +171,7 @@
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>158.0.8127.108</string>
+    <string>159.0.8154.59</string>
     <key>CFBundleSignature</key>
     <string>rimZ</string>
     <key>CFBundleURLTypes</key>
@@ -203,7 +203,7 @@
       </dict>
     </array>
     <key>CFBundleVersion</key>
-    <string>8127.108</string>
+    <string>8154.59</string>
     <key>DTCompiler</key>
     <string>com.apple.compilers.llvm.clang.1_0</string>
     <key>DTSDKBuild</key>
@@ -227,7 +227,7 @@
     <key>KSUpdateURL</key>
     <string>https://tools.google.com/service/update2</string>
     <key>KSVersion</key>
-    <string>158.0.8127.108</string>
+    <string>159.0.8154.59</string>
     <key>LSEnvironment</key>
     <dict>
       <key>MallocNanoZone</key>
@@ -267,7 +267,7 @@
     <key>OSAScriptingDefinition</key>
     <string>scripting.sdef</string>
     <key>SCMRevision</key>
-    <string>5ff9b21a37fbc784561076fb23670ae4694bb605-refs/branch-heads/8127@{#2964}</string>
+    <string>feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443}</string>
     <key>SMPrivilegedExecutables</key>
     <dict>
       <key>com.google.Chrome.UpdaterPrivilegedHelper</key>
